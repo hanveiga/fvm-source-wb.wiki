@@ -11,3 +11,6 @@ Pressure at t=1
 Pressure at t=100
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_100_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_100_bc_cor.png" width="250px">
+
+curve 1: eq state
+curve 2: numerical solution
