@@ -1,6 +1,9 @@
 ##FVM with no balancing / Perfect balancing:
 
 ###Preserving equilibrium solution:
+Note:
+curve 1: eq state
+curve 2: numerical solution
 
 Error at t=0.2 (u - u-eq)
 
@@ -23,8 +26,3 @@ Pressure at t=100
 (gaussian pulse scaled at 0.0001)
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-4_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-4_eql.png" width="250px">
-
-
-Note:
-curve 1: eq state
-curve 2: numerical solution
