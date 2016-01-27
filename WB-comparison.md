@@ -27,6 +27,8 @@ Pressure at t=100
 
 Residual Distribution with limiter / No limiter
 
+<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_pres_2_t_100.png" width="250px">
+
 
 
 
