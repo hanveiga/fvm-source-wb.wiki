@@ -14,9 +14,11 @@ Residual Distribution with limiter / No limiter:
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_2_t_02.png" width="250px">
 
 Pressure at t=1
+
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_1_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_1_bc_cor.png " width="250px">
 
 Residual Distribution with limiter / No limiter
+
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_pres_2_t_1.png" width="250px">
 
 Pressure at t=100
