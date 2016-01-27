@@ -11,7 +11,8 @@ FVM with no balancing / Perfect balancing:
 
 Residual Distribution with limiter / No limiter:
 
-<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_2_t_02.png" width="250px">
+<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_2_t_02.png" width="250px"> 
+<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_1_t_02.png" width="250px">
 
 Pressure at t=1
 
