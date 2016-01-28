@@ -7,9 +7,12 @@ curve 2: numerical solution
 Error at t=0.2 (u - u-eq)
 FVM with no balancing / Perfect balancing:
 
-<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertub.png" width="300px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertub_eql.png" width="300px">
+
+<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertub.png" width="300px">
+<img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertub_eql.png" width="300px">
 
 Residual Distribution with limiter / No limiter:
+
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_2_t_02.png" width="300px"> 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_1_t_02.png" width="300px">
