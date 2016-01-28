@@ -37,9 +37,12 @@ Residual Distribution with limiter / No limiter
 ###Equilibrium solution with big perturbation:
 (gaussian pulse scaled at 0.01)
 
+FVM with no balancing / Perfect balancing:
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-2_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-2_eql.png" width="250px">
 
 ###Equilibrium solution with small perturbation:
 (gaussian pulse scaled at 0.0001)
 
+
+FVM with no balancing / Perfect balancing:
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-4_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-4_eql.png" width="250px">
