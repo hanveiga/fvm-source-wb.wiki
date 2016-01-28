@@ -7,7 +7,6 @@ curve 2: numerical solution
 Error at t=0.2 (u - u-eq)
 FVM with no balancing / Perfect balancing:
 
-
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertub.png" width="300px">
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertub_eql.png" width="300px">
 
@@ -41,6 +40,8 @@ Residual Distribution with nonlinear limited lf / LF limited
 (gaussian pulse scaled at 0.01)
 
 FVM with no balancing / Perfect balancing:
+
+
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-2_fvm.png" width="300px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-2_eql.png" width="300px">
 
 ###Equilibrium solution with small perturbation:
@@ -48,4 +49,6 @@ FVM with no balancing / Perfect balancing:
 
 
 FVM with no balancing / Perfect balancing:
+
+
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-4_fvm.png" width="300px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_02_pertubation_10-4_eql.png" width="300px">
