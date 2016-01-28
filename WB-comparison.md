@@ -18,7 +18,7 @@ Pressure at t=1
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_1_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_1_bc_cor.png " width="250px">
 
-Residual Distribution with limiter / No limiter
+Residual Distribution with nonlinear limited lf / LF limited
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_pres_2_t_1.png" width="250px"> 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_pres_1_t_1.png" width="250px">
@@ -27,7 +27,7 @@ Pressure at t=100
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_100_fvm.png" width="250px"><img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/t_100_bc_cor.png" width="250px">
 
-Residual Distribution with limiter / No limiter
+Residual Distribution with nonlinear limited lf / LF limited
 
 <img src="https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/rd_pres_2_t_100.png" width="250px">
 
