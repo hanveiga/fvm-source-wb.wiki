@@ -8,6 +8,9 @@ t = 1
 
 Hydrostatic + perturbation:
 
-perturbation: 0.01
-
+perturbation: 0.001
+![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_balance_end_pert0.001.png)
+![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_no_balance_end_pert0.001.png)
 perturbation: 0.00001
+![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_balance_end_pert0.00001.png)
+![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_no_balance_end_pert0.00001.png)
