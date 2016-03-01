@@ -14,3 +14,7 @@ perturbation: 0.001
 perturbation: 0.00001
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_balance_end_pert0.00001.png)
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_no_balance_end_pert0.00001.png)
+
+
+seems to comply with results attained in this paper:
+http://epubs.siam.org/doi/pdf/10.1137/140984373
