@@ -25,3 +25,7 @@ t = 8.0
 100x400 grid
 
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/ray_pert_6.png)
+
+Details of experiment:
+http://www-troja.fjfi.cvut.cz/~liska/CompareEuler/compare8/
+http://www.astro.princeton.edu/~jstone/Athena/tests/rt/rt.html
