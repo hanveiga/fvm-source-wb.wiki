@@ -20,7 +20,7 @@ seems to comply with results attained in this paper:
 http://epubs.siam.org/doi/pdf/10.1137/140984373
 
 ## Raylight Taylor Instability
-Incorrect ? perturbation of interface is not done properly i think.
+Incorrect ? perturbation of interface is not done properly i think. Or need higher discretization order for space?
 t = 8.0
 100x400 grid
 
