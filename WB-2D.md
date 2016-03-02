@@ -24,7 +24,7 @@ no balance
 Seems to comply with results attained in this paper:
 http://epubs.siam.org/doi/pdf/10.1137/140984373
 
-## Raylight Taylor Instability
+##Rayleigh taylor Instability
 Incorrect ? Perturbation of interface is not done properly, or need higher discretization order for space?
 T = 8.0
 100x400 grid
