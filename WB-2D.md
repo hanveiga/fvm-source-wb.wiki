@@ -1,27 +1,32 @@
-Hydrostatic case:
+#Hydrostatic case:
 t = 0
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/static_no_balance_start_300x300.png)
-t = 1
+t = 1 (no balance)
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/static_no_balance_end_300x300.png)
+t=1 (perfect balance)
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/static_balance_end_300x300.png)
 
-
-Hydrostatic + perturbation:
-
-perturbation: 0.001
+#Hydrostatic + perturbation:
+##perturbation: 0.001
+t = 0.25
+perfect balance
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_balance_end_pert0.001.png)
+no balance
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_no_balance_end_pert0.001.png)
-perturbation: 0.00001
+
+##perturbation: 0.00001
+t = 0.25
+perfect balance
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_balance_end_pert0.00001.png)
+no balance
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/perturbation_no_balance_end_pert0.00001.png)
 
-
-seems to comply with results attained in this paper:
+Seems to comply with results attained in this paper:
 http://epubs.siam.org/doi/pdf/10.1137/140984373
 
 ## Raylight Taylor Instability
-Incorrect ? perturbation of interface is not done properly i think. Or need higher discretization order for space?
-t = 8.0
+Incorrect ? Perturbation of interface is not done properly, or need higher discretization order for space?
+T = 8.0
 100x400 grid
 
 ![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/ray_pert_6.png)
