@@ -18,3 +18,10 @@ perturbation: 0.00001
 
 seems to comply with results attained in this paper:
 http://epubs.siam.org/doi/pdf/10.1137/140984373
+
+## Raylight Taylor Instability
+Incorrect ? perturbation of interface is not done properly i think.
+t = 8.0
+100x400 grid
+
+![](https://dl.dropboxusercontent.com/u/7825087/fvm-wiki/2d/ray_pert_6.png)
